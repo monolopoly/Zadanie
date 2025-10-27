@@ -18,7 +18,7 @@ Zrezygnowałam z rejestracji/logowania uzytkowników oraz z uprawnień.
 
 ```bash
 # Klonowanie repozytorium
-git clone https://github.com/monolopoly/Zadanie
+git clone https://github.com/monolopoly/Zadanie.git
 cd Zadanie
 
 # Przygotowanie środowiska
