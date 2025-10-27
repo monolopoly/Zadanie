@@ -29,15 +29,3 @@ class TaskViewSet(viewsets.ModelViewSet):
         history = Task.history.all().select_related('history_user').order_by('-history_date')
         serializer = TaskHistorySerializer(history, many=True)
         return Response(serializer.data)
-
-
-"""
-    Endpoints:
-    - GET /zadanie/tasks/ - lista + filtrowanie
-    - POST /zadanie/tasks/ - dodawanie
-    - GET /zadanie/tasks/{id}/ - szczegóły
-    - PATCH /zadanie/tasks/{id}/ - edycja
-    - DELETE /zadanie/tasks/{id}/ - usuwanie
-    - GET /zadanie/tasks/{id}/history/ - historia pojedynczego zadania
-    - GET /zadanie/tasks/history_all/ - historia wszystkich zadań
-    """

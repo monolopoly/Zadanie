@@ -14,12 +14,3 @@ class TaskFilter(django_filters.FilterSet):
     class Meta:
         model = Task
         fields = ['id', 'name', 'description', 'status', 'assigned_to']
-
-"""
-    Filtrowanie zadań po każdym polu:
-    - id
-    - name (contains, case-insensitive)
-    - description (contains, case-insensitive)
-    - status (dokładnie)
-    - assigned_to (ID użytkownika)
-    """
