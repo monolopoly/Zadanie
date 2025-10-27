@@ -87,7 +87,7 @@ DATABASES = {
         'NAME': 'zadaniedb',
         'USER': 'zadanieuser',
         'PASSWORD': 'zadaniepassword',
-        'HOST': 'localhost',
+        'HOST': 'db',
         'PORT': '5432',
     }
 }
